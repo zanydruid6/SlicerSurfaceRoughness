@@ -1,5 +1,9 @@
 # SurfaceRoughness
 
+![SurfaceRoughness cover](Cover.png)
+
+Developed from Master's thesis research at the Computational Biophysics and Imaging Group (CBIG), Tampere University: pancreatic duct surface roughness from iodine contrast micro-CT.
+
 3D Slicer extension to compute surface roughness Ra and Rq from a segmentation or model mesh, show a roughness heatmap scalar, and export metrics to CSV.
 
 Research use only. Not for clinical use, diagnosis, or treatment decisions.
